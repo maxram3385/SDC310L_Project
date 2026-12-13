@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Dec 09, 2026 at 05:01 AM
+-- Generation Time: Dec 13, 2026 at 04:28 AM
 -- Server version: 10.4.14-MariaDB
 -- PHP Version: 8.5.12
 
@@ -55,7 +55,8 @@ INSERT INTO `products` (`product_id`, `product_name`, `category`, `description`,
 (101, 'Acoustic guitar', 'Instrument', 'Nylon-string classical guitar', 350.00),
 (102, 'Microphone', 'Live sound', 'Handheld cardioid microphone', 100.00),
 (103, 'Instrument cable', 'Accessories', '10-foot cable with XLR connectors on both ends', 20.00),
-(104, 'Microphone stand', 'Accessories', 'Tripod microphone stand', 70.00);
+(104, 'Microphone stand', 'Accessories', 'Tripod microphone stand', 70.00),
+(105, 'Guitar picks', 'Accessories', 'Pack of six medium picks', 5.00);
 
 --
 -- Indexes for dumped tables
